@@ -6,7 +6,6 @@ let api = 'https://6aacc6f6a2413bf0ec1102d3.mockapi.io/data2'
 
 export const useData = create((set, get) => ({
   data: [],
-
   getData: async () => {
     try {
       let { data } = await axios.get(api)
